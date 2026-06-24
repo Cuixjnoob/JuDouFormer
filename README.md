@@ -16,6 +16,9 @@ This repository contains inference, training, evaluation, and release audit
 files. Model weights are distributed as GitHub Release assets, not committed to
 git.
 
+The JuDou source database / dataset repository is maintained at
+[Cuixjnoob/JuDou](https://github.com/Cuixjnoob/JuDou).
+
 ## Release
 
 Current prepared release: `v0.1.0`
