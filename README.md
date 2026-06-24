@@ -59,6 +59,9 @@ python -m pytest -q
 
 ## Details
 
+See `examples/` for 120 fixed test examples with raw input, gold segmentation,
+and model prediction.
+
 Input data is JSONL:
 
 ```json
@@ -85,6 +88,7 @@ Validation:
 Repository layout:
 
 ```text
+examples/   fixed gold-vs-prediction examples
 judou/      data loading, metrics, vocabulary
 models/     LexiMemory-SemiCRF model
 scripts/    predict.py and evaluate.py
