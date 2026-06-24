@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "d_model": 384,
+  "num_layers": 8,
+  "num_heads": 6,
+  "ffn_dim": 1536,
+  "dropout": 0.1,
+  "max_char_len": 512,
+  "memory_hidden": 192,
+  "lmax_span": 96,
+  "span_len_emb_dim": 48,
+  "gap_aux_weight": 0.05
+}

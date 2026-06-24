@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Local and AutoDL runtime artifacts.
+outputs/
+results/
+logs/
+
+# Large model/data artifacts should be published as release assets, not git blobs.
+*.pt
+*.pth
+*.ckpt
+*.tar.gz
+*.zip
+
+# Local scratch data.
+data/raw/
+data/cache/
